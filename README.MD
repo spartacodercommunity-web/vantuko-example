@@ -28,7 +28,7 @@ The server exposes:
 | `WORKSPACE_ID` | `...uuid...` | your Vantuko workspace id |
 | `VANTOKU_TOKEN` | `...` | workspace-scoped Vantuko access token |
 | `RULE_FILE_SLUG` | `cart-discount.json` | rule file slug to evaluate |
-| `RULE_TRACE` | `true` | include Zen Engine trace |
+| `RULE_TRACE` | `true` | include Engine speed trace |
 
 ## Request
 
@@ -54,7 +54,7 @@ Response:
 
 1. At startup, `VantukoApiRulesLoader` fetches published rules from the Vantuko
    backend (`GET /workspaces/:id/rules/published`).
-2. Rules are compiled once with GoRules Zen Engine and cached by content hash.
+2. Rules are compiled once and cached by content hash.
 3. Each request resolves the tenant via `X-Tenant-Key` and calls
    `engine.evaluateForTenant(...)`, which falls back to workspace-wide (shared)
    rules when no tenant-specific rule matches.
