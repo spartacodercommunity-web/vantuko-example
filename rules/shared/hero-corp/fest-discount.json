@@ -1,0 +1,150 @@
+{
+  "edges": [
+    {
+      "id": "255a8b0e-7caf-4247-9d38-fa9726abaa8d",
+      "sourceId": "597e0ccc-ee91-401f-8855-5edb66bbfdf2",
+      "targetId": "20259701-7671-4566-b633-35021c011832",
+      "type": "edge"
+    },
+    {
+      "id": "22c180dd-7529-4505-accd-610ac9e77326",
+      "sourceHandle": "a3325de4-d116-4da0-9e72-fc1868fb0daf",
+      "sourceId": "20259701-7671-4566-b633-35021c011832",
+      "targetId": "d35d7d52-66fc-42da-b579-ac7f11897504",
+      "type": "edge"
+    },
+    {
+      "id": "7c9e6679-7425-40de-944b-e07fc1f90ae7",
+      "sourceHandle": "37bf601d-9a09-421b-9cef-f6a40783f221",
+      "sourceId": "20259701-7671-4566-b633-35021c011832",
+      "targetId": "a1b2c3d4-1111-4222-8333-444455556666",
+      "type": "edge"
+    },
+    {
+      "id": "e6e1da8a-000e-46ef-9cba-6c2bc7c59e57",
+      "sourceId": "d35d7d52-66fc-42da-b579-ac7f11897504",
+      "targetId": "c93f499b-3ffc-4403-9405-877a2ceaaedd",
+      "type": "edge"
+    },
+    {
+      "id": "9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d",
+      "sourceId": "a1b2c3d4-1111-4222-8333-444455556666",
+      "targetId": "c93f499b-3ffc-4403-9405-877a2ceaaedd",
+      "type": "edge"
+    }
+  ],
+  "nodes": [
+    {
+      "content": {
+        "schema": ""
+      },
+      "id": "597e0ccc-ee91-401f-8855-5edb66bbfdf2",
+      "name": "request",
+      "position": {
+        "x": -1090,
+        "y": -35
+      },
+      "type": "inputNode"
+    },
+    {
+      "content": {
+        "hitPolicy": "first",
+        "statements": [
+          {
+            "condition": "cart.promoCode != null",
+            "id": "a3325de4-d116-4da0-9e72-fc1868fb0daf",
+            "isDefault": false
+          },
+          {
+            "condition": "",
+            "id": "37bf601d-9a09-421b-9cef-f6a40783f221",
+            "isDefault": true
+          }
+        ]
+      },
+      "id": "20259701-7671-4566-b633-35021c011832",
+      "name": "switch1",
+      "position": {
+        "x": -790,
+        "y": -75
+      },
+      "type": "switchNode"
+    },
+    {
+      "content": {
+        "executionMode": "single",
+        "hitPolicy": "first",
+        "inputField": null,
+        "inputs": [
+          {
+            "field": "cart.promoCode",
+            "id": "9dff5251-f133-4218-90f0-3598ccedbaae",
+            "name": "Promo Code"
+          }
+        ],
+        "outputPath": null,
+        "outputs": [
+          {
+            "field": "output",
+            "id": "8562a33f-35f7-46dd-b141-61163834f9e3",
+            "name": "Discount"
+          }
+        ],
+        "passThrough": true,
+        "rules": [
+          {
+            "_id": "6f36f776-a596-4362-be8a-24cd85d6c766",
+            "8562a33f-35f7-46dd-b141-61163834f9e3": "500",
+            "9dff5251-f133-4218-90f0-3598ccedbaae": "\"DIWALI50\""
+          },
+          {
+            "_id": "895212e4-08c4-40fe-a416-b06938a61bbd",
+            "8562a33f-35f7-46dd-b141-61163834f9e3": "0",
+            "9dff5251-f133-4218-90f0-3598ccedbaae": ""
+          }
+        ]
+      },
+      "id": "d35d7d52-66fc-42da-b579-ac7f11897504",
+      "name": "decisionTable1",
+      "position": {
+        "x": -490,
+        "y": -115
+      },
+      "type": "decisionTableNode"
+    },
+    {
+      "content": {
+        "executionMode": "single",
+        "expressions": [
+          {
+            "id": "f9e8d7c6-5555-4444-3333-222211110000",
+            "key": "output",
+            "value": "0"
+          }
+        ],
+        "inputField": null,
+        "outputPath": null,
+        "passThrough": true
+      },
+      "id": "a1b2c3d4-1111-4222-8333-444455556666",
+      "name": "noPromoFallback",
+      "position": {
+        "x": -490,
+        "y": 55
+      },
+      "type": "expressionNode"
+    },
+    {
+      "content": {
+        "schema": ""
+      },
+      "id": "c93f499b-3ffc-4403-9405-877a2ceaaedd",
+      "name": "response",
+      "position": {
+        "x": -180,
+        "y": -35
+      },
+      "type": "outputNode"
+    }
+  ]
+}
