@@ -7,9 +7,9 @@
     "start": "node dist/index.js"
   },
   "dependencies": {
-    "@vantuko/rules-sdk": "file:../../sdk",
     "dotenv": "^18.0.10",
-    "express": "^5.1.0"
+    "express": "^5.1.0",
+    "vantuko-rules-sdk": "^1.0.0"
   },
   "devDependencies": {
     "@types/express": "^5.0.0",

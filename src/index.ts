@@ -6,7 +6,7 @@ import {
   LocalRulesLoader,
   RuleNotFoundError,
   RuleEvaluationError,
-} from '@vantuko/rules-sdk';
+} from 'vantuko-rules-sdk';
 
 const app = express();
 app.use(express.json());
