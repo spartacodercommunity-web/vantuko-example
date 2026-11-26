@@ -1,7 +1,7 @@
 # Example: Express backend evaluating Vantuko rules
 
 A minimal Express backend that loads published Vantuko decision rules into the
-`@vantuko/rules-sdk` engine and evaluates them per tenant on every request.
+`vantuko-rules-sdk` engine and evaluates them per tenant on every request.
 
 ## Run
 
