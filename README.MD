@@ -3,6 +3,7 @@
 A minimal Express backend that loads published Vantuko decision rules into the
 `vantuko-rules-sdk` engine and evaluates them per tenant on every request.
 
+Visit [Documentation](https://vantuko.co.in) for complete details.
 ## Run
 
 ```sh
